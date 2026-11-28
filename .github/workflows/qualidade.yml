@@ -1,0 +1,42 @@
+name: Qualidade
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  testes:
+    name: Testes (Python ${{ matrix.python-version }})
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Executar a suíte de testes
+        run: python -m unittest discover -s tests -t . -v
+
+  analise-estatica:
+    name: Lint, tipos e cobertura
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Instalar ferramentas de desenvolvimento
+        run: pip install ".[dev]"
+      - name: Ruff (estilo e boas práticas)
+        run: |
+          ruff check .
+          ruff format --check .
+      - name: Mypy (verificação de tipos)
+        run: mypy
+      - name: Cobertura de testes
+        run: |
+          coverage run -m unittest discover -s tests -t .
+          coverage report --fail-under=90
