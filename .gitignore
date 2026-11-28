@@ -1,0 +1,19 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Banco gerado em tempo de execução (recrie com: python scripts/seed.py)
+data/*.db
+data/*.db-journal
+
+.vscode/
+.idea/

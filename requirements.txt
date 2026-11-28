@@ -1,0 +1,5 @@
+# O sistema usa apenas a biblioteca padrão do Python (sqlite3, unittest, hashlib...).
+# Nenhuma dependência é obrigatória.
+#
+# Opcional, para executar os mesmos testes com pytest:
+# pytest>=7
