@@ -29,7 +29,7 @@ A implementação segue o **Documento Formal de Requisitos** (18 RF, 10 RNF,
   (`sqlite3`, `unittest`, `hashlib`, `abc`, `dataclasses`...).
 
 ```bash
-git clone <url-do-repositorio>
+git clone https://github.com/Erdeson-Monteiro/polo-moda-atendimento.git
 cd polo-moda-atendimento
 pip install -r requirements.txt   # opcional: o arquivo não exige pacotes
 ```
