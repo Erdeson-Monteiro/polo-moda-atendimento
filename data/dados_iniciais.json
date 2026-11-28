@@ -1,0 +1,69 @@
+{
+  "usuarios": [
+    {"perfil": "ADMINISTRADOR", "nome": "Administrador da Loja", "login": "admin", "senha": "admin123"},
+    {"perfil": "ATENDENTE", "nome": "Atendente Loja", "login": "atendente", "senha": "atende123"},
+    {"perfil": "GESTOR", "nome": "Gerente da Loja", "login": "gestor", "senha": "gestor123"}
+  ],
+  "produtos": [
+    {
+      "codigo": "1042",
+      "nome": "Camisa Polo Aurora",
+      "descricao": "Camisa polo em piquet de algodão, gola e punhos canelados.",
+      "preco": "129.90",
+      "disponibilidade": "DISPONIVEL",
+      "variacoes": [
+        {"tamanho": "P", "cor": "Azul-marinho", "disponibilidade": "DISPONIVEL"},
+        {"tamanho": "M", "cor": "Azul-marinho", "disponibilidade": "BAIXO_ESTOQUE"},
+        {"tamanho": "G", "cor": "Azul-marinho", "disponibilidade": "DISPONIVEL"},
+        {"tamanho": "M", "cor": "Branca", "disponibilidade": "DISPONIVEL"}
+      ],
+      "imagens": ["imagens/1042-frente.jpg", "imagens/1042-costas.jpg"]
+    },
+    {
+      "codigo": "1043",
+      "nome": "Bermuda Sarja Atlântico",
+      "descricao": "Bermuda em sarja com elastano, quatro bolsos.",
+      "preco": "149.90",
+      "disponibilidade": "BAIXO_ESTOQUE",
+      "variacoes": [
+        {"tamanho": "40", "cor": "Bege", "disponibilidade": "BAIXO_ESTOQUE"},
+        {"tamanho": "42", "cor": "Bege", "disponibilidade": "DISPONIVEL"}
+      ],
+      "imagens": ["imagens/1043.jpg"]
+    },
+    {
+      "codigo": "1044",
+      "nome": "Camiseta Básica Gola V",
+      "descricao": "Camiseta 100% algodão penteado.",
+      "preco": "59.90",
+      "disponibilidade": "INDISPONIVEL",
+      "variacoes": [
+        {"tamanho": "M", "cor": "Preta", "disponibilidade": "INDISPONIVEL"}
+      ],
+      "imagens": ["imagens/1044.jpg"]
+    },
+    {
+      "codigo": "1045",
+      "nome": "Calça Jeans Slim Horizonte",
+      "descricao": "Calça jeans com elastano, lavagem escura.",
+      "preco": "219.90",
+      "disponibilidade": "DISPONIVEL",
+      "variacoes": [
+        {"tamanho": "40", "cor": "Azul", "disponibilidade": "DISPONIVEL"},
+        {"tamanho": "42", "cor": "Azul", "disponibilidade": "DISPONIVEL"},
+        {"tamanho": "44", "cor": "Azul", "disponibilidade": "INDISPONIVEL"}
+      ],
+      "imagens": ["imagens/1045.jpg"]
+    },
+    {
+      "codigo": "1046",
+      "nome": "Jaqueta Corta-Vento Brisa",
+      "descricao": "Lançamento: cadastro em revisão, ainda não publicado.",
+      "preco": "289.00",
+      "disponibilidade": "DISPONIVEL",
+      "variacoes": [],
+      "imagens": [],
+      "publicado": false
+    }
+  ]
+}
